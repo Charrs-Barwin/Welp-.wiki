@@ -1,0 +1,19 @@
+-Business
+--Name :string
+--Location :string
+--phone# :int
+--website :url
+--has_many Reviews
+--has_one owner :user
+
+-User
+--Name
+--email
+--has_many Reviews
+--has_many Businesses
+
+-Reviews
+--Post :text
+--Rating :int
+--has_one reviewer
+--has_one business
